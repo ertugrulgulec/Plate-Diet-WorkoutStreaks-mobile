@@ -1,0 +1,34 @@
+[Unit]
+Description=Seri Takip yedekleme API'si
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=seritakip
+Group=seritakip
+EnvironmentFile=/opt/seri-takip/env
+ExecStart=/usr/bin/python3 /opt/seri-takip/seri_api.py
+Restart=on-failure
+RestartSec=3
+
+# Diğer projeyi etkilemesin: bellek ve CPU sınırı
+MemoryMax=80M
+MemorySwapMax=40M
+CPUQuota=50%
+TasksMax=64
+
+# Sıkılaştırma: yalnızca veri klasörüne yazabilir
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ReadWritePaths=/opt/seri-takip/data
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+
+[Install]
+WantedBy=multi-user.target

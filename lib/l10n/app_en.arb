@@ -1,0 +1,119 @@
+{
+  "@@locale": "en",
+  "appTitle": "Plate",
+  "dontBreak": "Don't break the streak!",
+  "diet": "Diet",
+  "workout": "Workout",
+  "dietButton": "DIET",
+  "workoutButton": "WORKOUT",
+  "today": "TODAY",
+  "dayN": "Day {n}",
+  "@dayN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "daysCount": "{count, plural, =1{1 day} other{{count} days}}",
+  "@daysCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "greatMsg": "Great! {habit} streak: {days}",
+  "@greatMsg": {
+    "placeholders": {
+      "habit": {
+        "type": "String"
+      },
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "perfectMsg": "Perfect day! {habit} streak: {days}",
+  "@perfectMsg": {
+    "placeholders": {
+      "habit": {
+        "type": "String"
+      },
+      "days": {
+        "type": "String"
+      }
+    }
+  },
+  "undoTitle": "Undo check?",
+  "undoBody": "Today's check will be removed: {habit}",
+  "@undoBody": {
+    "placeholders": {
+      "habit": {
+        "type": "String"
+      }
+    }
+  },
+  "cancel": "Cancel",
+  "undo": "Undo",
+  "holdToUndo": "Long-press a grey button to undo",
+  "dayLocked": "Day {n} ({date}) hasn't come yet",
+  "@dayLocked": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "daySummary": "Day {n} ({date})",
+  "@daySummary": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "hevyTitle": "Hevy connection",
+  "hevyInfo": "Workouts you log in Hevy are checked here automatically. Requires Hevy Pro: create a personal API key at developers.hevy.com/api-key and paste it below.",
+  "apiKey": "API key",
+  "connect": "CONNECT",
+  "disconnect": "Disconnect",
+  "syncNow": "SYNC NOW",
+  "connected": "Connected",
+  "notConnected": "Not connected",
+  "invalidKey": "Invalid API key",
+  "syncError": "Couldn't reach Hevy. Check your connection.",
+  "syncAdded": "{count, plural, =0{Hevy: no new workout days} =1{Hevy: 1 workout day added} other{Hevy: {count} workout days added}}",
+  "@syncAdded": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lastSync": "Last sync: {time}",
+  "@lastSync": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "loginTagline": "Tick your diet and workout every day. Keep the streak alive!",
+  "continueWithGoogle": "CONTINUE WITH GOOGLE",
+  "continueWithoutLogin": "Continue without signing in",
+  "signInFailed": "Sign-in failed. Check your connection and try again.",
+  "settings": "Settings",
+  "signIn": "SIGN IN WITH GOOGLE",
+  "signOut": "Sign out",
+  "signOutTitle": "Sign out?",
+  "signOutBody": "Your checks are saved to your Google account and will be removed from this phone. Sign in again to get them back.",
+  "backupOn": "Backed up to your Google account",
+  "backupOff": "Not signed in: your checks are only on this phone"
+}
