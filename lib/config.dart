@@ -15,6 +15,7 @@ class AppConfig {
   /// GOOGLE_CLIENT_IDS ile aynı olmalıdır.
   static const googleWebClientId = String.fromEnvironment(
     'GOOGLE_WEB_CLIENT_ID',
-    defaultValue: '',
+    defaultValue:
+        '198189044563-l0gm1ph3u30rk246t269oavq8tdt0o7n.apps.googleusercontent.com',
   );
 }
